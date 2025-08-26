@@ -2,22 +2,33 @@ body {
   width: 100vw;
   height: 100vh;
 }
-.head {
-  /* background-image: url(Header.jpg); */
+/* .head {
+  background-image: url(Header.jpg);
   display: flex;
   justify-content: space-between;
   align-items: center;
   padding: 1rem;
   font-family: cursive;
   color: rgb(17, 69, 17);
-  flex-wrap: wrap; /* Allow items to wrap on smaller screens */
+  flex-wrap: wrap; /* Allow items to wrap on smaller screens 
+} */
+
+.head {
+  background-image: url("Header.jpg"); /* replace with your file name */
+  background-size: cover; /* makes it cover full area */
+  background-position: center; /* centers the image */
+  background-repeat: no-repeat; /* avoids repetition */
+  color: #ffd1dc; /* text color (so it's visible on image) */
+  padding: 2rem;
+  /* text-align: center; */
+  font-family: cursive;
 }
 
 .contact {
   text-align: right;
   font-family: Arial, sans-serif;
   font-size: 0.9rem;
-  color: #333;
+  color: #ffd1dc;
   display: flex;
   flex-direction: column;
   padding-right: 2rem;
